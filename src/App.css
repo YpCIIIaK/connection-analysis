@@ -555,7 +555,7 @@ body {
 .service-ping.ok {
     color: var(--accent-tertiary);
 }
-}
+
 
 .dot.green {
     background: var(--accent-primary);
